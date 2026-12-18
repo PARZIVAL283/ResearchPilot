@@ -1,12 +1,10 @@
 <!-- ================= PROFILE BANNER ================= -->
 
 <p align="center">
-  <img src="./assets/profile-banner.png"
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=ResearchPilot&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=AI-Powered%20Research%20Companion&descAlignY=68&descSize=20"
        width="100%"
        alt="ResearchPilot - AI-Powered Research Companion"/>
 </p>
-
-<h1 align="center">ResearchPilot</h1>
 
 <h3 align="center">
   An AI-Powered Research Companion for Reading, Understanding, and Citing Papers
@@ -201,7 +199,6 @@ ResearchPilot/
 │   ├── src/
 │   │   └── components/  # PaperDetails, PDF viewer, summary panel
 │   └── package.json
-├── assets/              # Banner and screenshots
 └── README.md
 ```
 
