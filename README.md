@@ -15,9 +15,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME/ResearchPilot">
-    <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Application-00C853?style=for-the-badge&logo=rocket&logoColor=white" alt="Live Demo"/>
-  </a>
   <img src="https://img.shields.io/badge/Generative-AI-8A2BE2?style=for-the-badge" alt="Generative AI"/>
   <img src="https://img.shields.io/badge/React-TypeScript-3178C6?style=for-the-badge&logo=react&logoColor=white" alt="React TypeScript"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
