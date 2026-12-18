@@ -1,150 +1,184 @@
-# 🚀 ResearchPilot
+<!-- ================= PROFILE BANNER ================= -->
 
-### `Your AI-Powered Research Companion`
+<p align="center">
+  <img src="./assets/profile-banner.png"
+       width="100%"
+       alt="ResearchPilot - AI-Powered Research Companion"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Powered%20By-Generative%20AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Powered%20By-Generative%20AI-8A2BE2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Frontend-React%20%2B%20TypeScript-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/Frontend-React%20%2B%20TypeScript-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Database-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/Database-PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
-\</p>
+<h1 align="center">ResearchPilot</h1>
 
-\<p align="center">
-&#x20; \<b>Research smarter. Understand deeper. Discover faster.\</b>
-\</p>
+<h3 align="center">
+  An AI-Powered Research Companion for Reading, Understanding, and Citing Papers
+</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Read+Research+Papers+Faster+with+AI;Generative+AI+%7C+React+%7C+FastAPI+%7C+PostgreSQL;From+Raw+PDF+to+Cited+Summaries" alt="Typing SVG"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME/ResearchPilot">
+    <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Application-00C853?style=for-the-badge&logo=rocket&logoColor=white" alt="Live Demo"/>
+  </a>
+  <img src="https://img.shields.io/badge/Generative-AI-8A2BE2?style=for-the-badge" alt="Generative AI"/>
+  <img src="https://img.shields.io/badge/React-TypeScript-3178C6?style=for-the-badge&logo=react&logoColor=white" alt="React TypeScript"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+</p>
 
 ---
 
-## 🌌 Overview
+## 🌍 Project Overview
 
-**ResearchPilot** is an AI-powered research assistant designed to simplify academic research for students and researchers.
+Reading research papers is slow. Students and researchers spend hours decoding dense PDFs before they can even decide whether a paper is useful.
 
-It combines document processing with Generative AI to help users upload, analyze, summarize, explore, and compare academic research papers — all within one workspace.
+**ResearchPilot** is a research workspace that combines a built-in PDF viewer with generative AI. Upload a paper, read it alongside a structured AI summary, and jump directly to the pages that support each point.
 
-Whether you're exploring a new research topic, understanding complex methodologies, or identifying differences between multiple studies, ResearchPilot helps make the process smarter and more efficient.
+The project covers the full application workflow, from document handling and AI integration to a responsive frontend and a typed, database-backed API.
 
-## ✨ Key Features
+### 🎯 Project Objectives
 
-| Feature                  | Description                                                                                                  |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------ |
-| 📄 PDF Upload            | Upload academic research papers and extract their content.                                                   |
-| 🧠 AI Summarization      | Generate structured summaries using Generative AI.                                                           |
-| 💬 Intelligent Q&A       | Ask questions about a research paper and receive context-based answers with page references.                 |
-| 📊 Paper Comparison      | Compare two papers across research problems, objectives, methodologies, datasets, findings, and limitations. |
-| 📚 Research Library      | Organize and manage uploaded research papers.                                                                |
-| 📖 Integrated PDF Viewer | Read and navigate academic papers inside the application.                                                    |
+- Make academic papers faster to read and understand.
+- Generate clear, structured AI summaries from PDFs.
+- Link summary points back to the source pages with citations.
+- Render AI output cleanly (headings, lists, tables) using Markdown.
+- Provide a fast, typed REST API with FastAPI.
+- Store papers and results reliably in PostgreSQL.
 
-## 🛠️ Technology Stack
+---
 
-### Frontend
+## 🚀 Key Features
 
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
-- React Markdown
+| Feature | Description |
+|---|---|
+| 📄 Integrated PDF Viewer | Read papers directly in the app without switching tabs |
+| 🤖 AI Summaries | Structured summaries generated by a large language model |
+| 📌 Page Citations | Summary points reference the pages they came from |
+| 📝 Rich Markdown Rendering | Headings, lists and tables rendered with `react-markdown` and `remark-gfm` |
+| 🗂️ Paper Library | Store and revisit uploaded papers |
+| ⚡ Fast Backend | Async REST API built with FastAPI |
 
-### Backend
-
-- Python
-- FastAPI
-- SQLAlchemy
-- PyMuPDF
-
-### Database
-
-- PostgreSQL
-
-### AI Integration
-
-- Groq API
-- OpenAI GPT-OSS-120B
+---
 
 ## 🏗️ System Architecture
 
-```text
-              ┌──────────────────────┐
-              │      User Interface  │
-              │   React + TypeScript │
-              └──────────┬───────────┘
-                         │
-                         ▼
-              ┌──────────────────────┐
-              │      FastAPI         │
-              │      Backend         │
-              └──────────┬───────────┘
-                         │
-          ┌──────────────┼──────────────┐
-          ▼              ▼              ▼
-    ┌───────────┐  ┌────────────┐  ┌────────────┐
-    │ PDF       │  │ AI Service │  │ PostgreSQL │
-    │ Processing│  │ Groq API   │  │ Database   │
-    └───────────┘  └────────────┘  └────────────┘
+```mermaid
+flowchart LR
+    A[User] --> B[React + TypeScript]
+    B -->|REST API| C[FastAPI]
+    C --> D[(PostgreSQL)]
+    C --> E[LLM API]
+    E -->|Summary + Citations| C
+    C --> B
 ```
 
-## ⚙️ Getting Started
+---
 
-Follow these steps to run ResearchPilot locally.
+## ⚙️ Project Workflow
+
+1. Paper Upload
+2. PDF Text Extraction
+3. Content Chunking by Page
+4. Prompt Construction
+5. AI Summary Generation
+6. Citation Mapping to Pages
+7. Markdown Cleaning and Normalization
+8. Rendering in the Interactive Viewer
+
+---
+
+## 🧠 AI Summary Pipeline
+
+The AI output is post-processed before display:
+
+- **Markdown cleaning:** headings are normalized and extra line breaks removed.
+- **Rendering:** `react-markdown` with `remark-gfm` displays headings, lists and tables correctly.
+- **Citations:** page references let readers verify every claim in the original PDF.
+
+---
+
+## 🖥️ Interactive Web Application
+
+| Page | Description |
+|---|---|
+| Library | Browse and manage uploaded papers |
+| Paper Details | PDF viewer with the AI summary side by side |
+| Summary Panel | Structured summary with page citations |
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,vite" alt="React, TypeScript, Vite"/>
+</p>
+
+### Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres" alt="Python, FastAPI, PostgreSQL"/>
+</p>
+
+### AI & Libraries
+
+<p>
+  <img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge" alt="Generative AI"/>
+  <img src="https://img.shields.io/badge/react--markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="react-markdown"/>
+  <img src="https://img.shields.io/badge/remark--gfm-FF4B4B?style=for-the-badge" alt="remark-gfm"/>
+</p>
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code"/>
+</p>
+
+---
+
+## 📦 Getting Started
 
 ### Prerequisites
 
-- Python 3.11+
-- Node.js 22+
-- PostgreSQL
-- Groq API Key
+- Node.js 18+
+- Python 3.10+
+- PostgreSQL 14+
+- An API key for your LLM provider
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/PARZIVAL283/ResearchPilot.git
+git clone https://github.com/YOUR_USERNAME/ResearchPilot.git
 cd ResearchPilot
 ```
 
 ### 2. Backend Setup
 
 ```bash
+cd backend
 python -m venv venv
+venv\Scripts\activate        # Windows
+# source venv/bin/activate   # macOS / Linux
+pip install -r requirements.txt
 ```
 
-Activate the virtual environment.
-
-**Windows:**
-
-```powershell
-venv\Scripts\activate
-```
-
-Install dependencies:
-
-```bash
-pip install -r backend/requirements.txt
-```
-
-> Make sure `backend/requirements.txt` is present in the repository. If your dependencies are recorded elsewhere, update this command accordingly.
-
-Create `backend/.env`:
+Create a `.env` file inside `backend/`:
 
 ```env
-DATABASE_URL=postgresql://your_user:your_password@localhost:5432/researchpilot_db
-GROQ_API_KEY=your_groq_api_key
+DATABASE_URL=postgresql://user:password@localhost:5432/researchpilot
+LLM_API_KEY=your_api_key_here
 ```
 
-Create the PostgreSQL database and configure your credentials.
-
-Start the backend:
+Run the server:
 
 ```bash
-cd backend
-uvicorn app.main:app --reload
+uvicorn main:app --reload
 ```
 
-Backend API: `http://127.0.0.1:8000`
-
-API documentation: `http://127.0.0.1:8000/docs`
+API docs: `http://localhost:8000/docs`
 
 ### 3. Frontend Setup
-
-Open another terminal:
 
 ```bash
 cd frontend
@@ -152,60 +186,73 @@ npm install
 npm run dev
 ```
 
-Frontend: `http://localhost:5173`
-
-## 📂 Project Structure
-
-```text
-ResearchPilot/
-│
-├── backend/
-│   ├── app/
-│   │   ├── ai_routes.py
-│   │   ├── ai_service.py
-│   │   ├── database.py
-│   │   ├── main.py
-│   │   ├── models.py
-│   │   ├── pdf_service.py
-│   │   ├── routes.py
-│   │   ├── schemas.py
-│   │   └── upload_routes.py
-│   │
-│   └── uploads/
-│
-├── frontend/
-│   ├── public/
-│   └── src/
-│       ├── components/
-│       ├── services/
-│       ├── App.tsx
-│       └── main.tsx
-│
-└── .gitignore
-```
-
-## 🎯 Project Vision
-
-ResearchPilot aims to reduce the complexity of academic literature analysis by bringing essential research tools into a single AI-powered environment.
-
-Our vision is to help students and researchers spend less time navigating documents and more time discovering meaningful insights.
-
-## 🚧 Future Improvements
-
-- Semantic search across research papers
-- Research paper discovery and external academic database integration
-- Citation and reference extraction
-- Exportable research reports
-- Multilingual AI assistance
-- Advanced research gap detection
-
-## 👨‍💻 Developer
-
-**Parzival**
-
-- GitHub: [@PARZIVAL283](https://github.com/PARZIVAL283)
-- Project: [ResearchPilot](https://github.com/PARZIVAL283/ResearchPilot)
+Open: `http://localhost:5173`
 
 ---
 
-\<p align="center">   \<b>Built with ❤️ and Generative AI\</b>   \<br/>   \<i>Research smarter. Let ResearchPilot lead the way.\</i> \</p>
+## 📁 Project Structure
+
+```
+ResearchPilot/
+├── backend/             # FastAPI app, routes, AI service
+│   ├── main.py
+│   └── requirements.txt
+├── frontend/            # React + TypeScript app
+│   ├── src/
+│   │   └── components/  # PaperDetails, PDF viewer, summary panel
+│   └── package.json
+├── assets/              # Banner and screenshots
+└── README.md
+```
+
+---
+
+## 🔭 Future Improvements
+
+- Chat with a paper (Q&A over the PDF)
+- Compare multiple papers side by side
+- Export summaries and citations (BibTeX)
+- Highlights and personal notes
+- User accounts and shared collections
+
+---
+
+## 🎯 Project Vision
+
+Make academic research more accessible by helping students and researchers spend less time decoding papers and more time building on them.
+
+---
+
+## 👨‍💻 About the Developer
+
+**YOUR NAME**
+
+Computer Science and Engineering Student | Applied AI, Automation & Research
+
+Contributing project work under the **IEEE CIS IUBAT Student Branch**.
+
+Interested in Generative AI, automation, and building practical AI-powered applications.
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR_HANDLE">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>Building practical solutions through AI and research.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" alt="Footer"/>
+</p>
